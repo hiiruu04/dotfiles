@@ -1,0 +1,39 @@
+# ── PATH ─────────────────────────────────────────────────────────────
+export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
+
+# ── Editor ───────────────────────────────────────────────────────────
+export EDITOR='nvim'
+export VISUAL='nvim'
+export PAGER='bat --style=plain'
+
+# ── Language & Locale ────────────────────────────────────────────────
+export LANG=en_US.UTF-8
+export LC_ALL=en_US.UTF-8
+
+# ── Go ───────────────────────────────────────────────────────────────
+export GOPATH="$HOME/go"
+export PATH="$GOPATH/bin:$PATH"
+
+# ── Node (nvm) ──────────────────────────────────────────────────────
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # loads nvm + adds node to PATH
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+export PATH="./node_modules/.bin:$PATH"  # run local npm bins without npx
+
+# ── Python ───────────────────────────────────────────────────────────
+export PYTHON_HISTORY="$HOME/.python_history"
+
+# ── Less ─────────────────────────────────────────────────────────────
+export LESS='-R -i --mouse'
+export LESSOPEN='|~/.lessfilter %s'  # optional: for syntax highlight in less
+
+# ── Ripgrep ──────────────────────────────────────────────────────────
+export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
+
+# ── Bat ──────────────────────────────────────────────────────────────
+export BAT_THEME='Catppuccin Macchiato'  # falls back to default if not installed
+export MANPAGER="sh -c 'col -bx | bat -l man -p'"
+
+# ── Zellij ───────────────────────────────────────────────────────────
+export ZELLIJ_AUTO_ATTACH=true
+export ZELLIJ_AUTO_EXIT=true

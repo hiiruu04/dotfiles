@@ -1,0 +1,13 @@
+# Fzf default search command using ripgrep
+# --files: List files
+# --hidden: Include hidden files
+# --glob: Exclude patterns
+--hidden
+--glob=!.git/*
+--glob=!node_modules/*
+--glob=!*.pyc
+--glob=!__pycache__/*
+--glob=!target/*
+--glob=!*.min.js
+--glob=!*.min.css
+--smart-case

@@ -1,0 +1,92 @@
+# ── General ──────────────────────────────────────────────────────────
+alias c='clear'
+alias h='history'
+alias q='exit'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+
+# ── Modern replacements ──────────────────────────────────────────────
+alias ls='eza --icons --group-directories-first'
+alias ll='eza -l --icons --group-directories-first --git'
+alias la='eza -la --icons --group-directories-first --git'
+alias lt='eza --tree --level=2 --icons'
+alias lt3='eza --tree --level=3 --icons'
+alias find='fd'
+
+# Ubuntu compat (fd installs as fdfind, bat installs as batcat)
+command -v fdfind &>/dev/null && alias fd='fdfind'
+command -v batcat &>/dev/null && alias bat='batcat' && alias cat='batcat --style=auto'
+
+# ── Git ──────────────────────────────────────────────────────────────
+alias g='git'
+alias gs='git status'
+alias gl='git log --oneline --graph --decorate -20'
+alias gla='git log --oneline --graph --decorate --all'
+alias gd='git diff'
+alias gds='git diff --staged'
+alias ga='git add'
+alias gaa='git add .'
+alias gc='git commit'
+alias gca='git commit -a'
+alias gp='git push'
+alias gpl='git pull'
+alias gb='git branch'
+alias gco='git checkout'
+alias gsw='git switch'
+alias gst='git stash'
+alias gstp='git stash pop'
+alias lg='lazygit'
+
+# ── Web Dev ──────────────────────────────────────────────────────────
+alias ni='npm install'
+alias nr='npm run'
+alias ns='npm start'
+alias nb='npm run build'
+alias nt='npm test'
+alias nid='npm install --save-dev'
+alias nig='npm install -g'
+alias nrn='npx create-next-app@latest'
+alias dev='npm run dev'
+
+# ── Python ───────────────────────────────────────────────────────────
+alias py='python3'
+alias pip='pip3'
+alias venv='python3 -m venv venv && source venv/bin/activate'
+alias va='source venv/bin/activate'
+alias vd='deactivate'
+alias jn='jupyter notebook'
+alias jl='jupyter lab'
+
+# ── Go ───────────────────────────────────────────────────────────────
+alias gor='go run'
+alias gob='go build'
+alias got='go test ./...'
+alias gom='go mod'
+alias gotidy='go mod tidy'
+
+# ── Docker ───────────────────────────────────────────────────────────
+alias dk='docker'
+alias dkc='docker compose'
+alias dkcu='docker compose up -d'
+alias dkcd='docker compose down'
+alias dkps='docker ps'
+alias dki='docker images'
+
+# ── System ───────────────────────────────────────────────────────────
+alias ports='ss -tulanp'
+alias myip='curl -s ifconfig.me'
+alias du1='du -h --max-depth=1 | sort -hr'
+alias df='df -h -x tmpfs -x devtmpfs'
+alias mem='free -h'
+alias top='htop 2>/dev/null || top'
+
+# ── Zellij ───────────────────────────────────────────────────────────
+alias zj='zellij'
+alias zja='zellij attach'
+alias zjl='zellij list-sessions'
+
+# ── Neovim ───────────────────────────────────────────────────────────
+alias v='nvim'
+alias vi='nvim'
+alias vim='nvim'

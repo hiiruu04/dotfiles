@@ -1,0 +1,97 @@
+# Starship Prompt Configuration
+# Theme: Catppuccin Macchiato — https://catppuccin.com
+# Docs: https://starship.rs/config/
+
+# Catppuccin Macchiato palette
+# Rosewater #f4dbd6  Flamingo  #f0c6c6  Pink      #f5bde6
+# Mauve     #c6a0f6  Red       #ed8796  Maroon    #ee99a0
+# Peach     #f5a97f  Yellow    #eed49f  Green     #a6da95
+# Teal      #8bd5ca  Sky       #91d7e3  Sapphire  #7dc4e4
+# Blue      #8aadf4  Lavender  #b7bdf8  Text      #cad3f5
+# Subtext1  #b8c0e0  Subtext0  #a5adcb  Overlay2  #939ab7
+# Overlay1  #8087a2  Overlay0  #6e738d  Surface2  #5b6078
+# Surface1  #494d64  Surface0  #363a4f  Base      #1e2030
+# Mantle    #181926  Crust     #11111b
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$golang\
+$rust\
+$docker_context\
+$cmd_duration\
+$line_break\
+$character"""
+
+# Right-side prompt (shown on the right edge)
+right_format = """$time"""
+
+[character]
+success_symbol = "[❯](#a6da95)"
+error_symbol = "[❯](#ed8796)"
+vimcmd_symbol = "[❮](#a6da95)"
+
+[directory]
+truncation_length = 3
+truncate_to_repo = true
+style = "#8bd5ca bold"
+read_only = " 🔒"
+format = "[$path]($style)[$read_only]($read_only_style) "
+
+[git_branch]
+symbol = ""
+style = "#c6a0f6 bold"
+format = "on [$symbol$branch]($style) "
+
+[git_status]
+style = "#ed8796 bold"
+format = '([$all_status$ahead_behind]($style) )'
+conflicted = "=${count} "
+ahead = "⇡${count} "
+behind = "⇣${count} "
+diverged = "⇕⇡${ahead_count}⇣${behind_count} "
+untracked = "?${count} "
+stashed = "\\$${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = "»${count} "
+deleted = "✘${count} "
+
+[cmd_duration]
+min_time = 2_000
+format = "took [$duration]($style) "
+style = "#eed49f bold"
+
+[python]
+symbol = ""
+format = "[$symbol$version]($style) "
+style = "#eed49f"
+
+[nodejs]
+symbol = ""
+format = "[$symbol$version]($style) "
+style = "#a6da95 bold"
+
+[golang]
+symbol = ""
+format = "[$symbol$version]($style) "
+style = "#8bd5ca bold"
+
+[rust]
+symbol = ""
+format = "[$symbol$version]($style) "
+style = "#ed8796 bold"
+
+[docker_context]
+symbol = ""
+format = "[$symbol$context]($style) "
+style = "#8aadf4"
+
+[time]
+disabled = false
+format = "[$time]($style)"
+style = "#a5adcb"
+time_format = "%H:%M"

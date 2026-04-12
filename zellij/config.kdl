@@ -1,0 +1,56 @@
+// Zellij Configuration
+// Docs: https://zellij.dev/documentation/
+
+// Theme - Catppuccin Macchiato inspired
+theme "catppuccin-macchiato"
+
+// Mouse
+mouse_mode true
+scroll_buffer_size 10000
+
+// Pane
+default_layout "compact"
+pane_frames false
+
+// Keybinds
+keybinds {
+    normal {
+        // Easier pane splitting
+        bind "Ctrl h" { MoveFocus "Left"; }
+        bind "Ctrl l" { MoveFocus "Right"; }
+        bind "Ctrl j" { MoveFocus "Down"; }
+        bind "Ctrl k" { MoveFocus "Up"; }
+    }
+    shared {
+        // Quick access to common tools
+        bind "Ctrl t" { NewTab; }
+        bind "Ctrl w" { ClosePane; }
+    }
+    tab {
+        bind "1" { GoToTab 1; }
+        bind "2" { GoToTab 2; }
+        bind "3" { GoToTab 3; }
+        bind "4" { GoToTab 4; }
+        bind "5" { GoToTab 5; }
+    }
+}
+
+// Plugins
+plugins {
+    tab-bar { path "tab-bar"; }
+    status-bar { path "status-bar"; }
+    strider { path "strider"; }
+    compact-bar { path "compact-bar"; }
+}
+
+// UI
+ui {
+    pane_frames {
+        rounded_corners true
+        hide_session_name false
+    }
+}
+
+// Auto layout for sessions
+auto_layout true
+session_serialization false
