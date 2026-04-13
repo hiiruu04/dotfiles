@@ -24,7 +24,7 @@ keybinds {
     shared {
         // Quick access to common tools
         bind "Ctrl t" { NewTab; }
-        bind "Ctrl w" { ClosePane; }
+        bind "Ctrl w" { CloseFocus; }
     }
     tab {
         bind "1" { GoToTab 1; }
