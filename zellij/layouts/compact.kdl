@@ -1,0 +1,9 @@
+// Zellij layout with keybinding hints at the bottom
+layout {
+    default_tab_template {
+        children
+        pane size=2 borderless=true {
+            plugin location="zellij:status-bar"
+        }
+    }
+}
