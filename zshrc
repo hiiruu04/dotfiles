@@ -5,7 +5,6 @@ ZSH_THEME=""  # Starship handles the prompt
 # Plugins (install the 3 external ones — see SETUP.md)
 plugins=(
   git
-  z                    # directory jumping (built-in)
   fzf                  # fuzzy finder integration
   zsh-completions      # extra tab completions
   zsh-autosuggestions  # grey history suggestions
